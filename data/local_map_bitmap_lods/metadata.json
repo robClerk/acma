@@ -1,0 +1,50 @@
+{
+  "generated_at_utc": "2026-02-21T13:26:51.208479+00:00",
+  "resolution_scale": 2.0,
+  "bbox": {
+    "min_lon": 113.0,
+    "min_lat": -44.8,
+    "max_lon": 154.0,
+    "max_lat": -10.0
+  },
+  "levels": {
+    "low": {
+      "filename": "lod_low.png",
+      "width": 4096,
+      "height": 3072
+    },
+    "medium": {
+      "filename": "lod_medium.png",
+      "width": 8192,
+      "height": 6144
+    },
+    "high": {
+      "filename": "lod_high.png",
+      "width": 16384,
+      "height": 12288
+    }
+  },
+  "sources": {
+    "countries": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_admin_0_countries.zip",
+    "states": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_admin_1_states_provinces.zip",
+    "lakes": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_lakes.zip",
+    "lakes_historic": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_lakes_historic.zip",
+    "playas": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_playas.zip",
+    "rivers": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_rivers_lake_centerlines.zip",
+    "urban_areas": "C:\\dev\\python\\ACMA\\data\\source\\ne_10m_urban_areas.zip",
+    "relief": "disabled"
+  },
+  "styles": {
+    "ocean": "#cfe8f6",
+    "land_base": "#d9dfc3",
+    "state_palette": "categorical",
+    "lakes": "#9fc9df",
+    "seasonal_lakes": "#b8d2df",
+    "playas": "#c7d8dc",
+    "rivers": "#6eaad0",
+    "urban_areas": "#a5a5a5",
+    "coast": "#5f6f52",
+    "relief_enabled": false,
+    "relief_strength": 0.32
+  }
+}

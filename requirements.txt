@@ -1,0 +1,8 @@
+pandas
+requests
+PySide6
+geopandas
+pyogrio
+shapely
+pyproj
+requests
